@@ -47,7 +47,7 @@ export default function TransactionListPage({ transactionType }: TransactionList
 
   const categories = useQuery({
     queryKey: queryKeys.categories({ transaction_type: transactionType }),
-    queryFn: () => categoriesApi({ transaction_type: transactionType }),
+    queryFn: () => categoriesApi({ transaction_type: transactionType, is_active: true }),
   })
 
   const list = useQuery({

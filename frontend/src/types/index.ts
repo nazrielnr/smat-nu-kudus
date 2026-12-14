@@ -32,6 +32,8 @@ export interface TransactionCategory {
   code?: string
   transaction_type: TransactionType
   default_account_id?: string | null
+  description?: string | null
+  is_active?: boolean | number
 }
 
 export interface Wakif {

@@ -189,9 +189,24 @@ function pickArray(raw: unknown): unknown[] {
 
 export async function categoriesApi(params?: {
   transaction_type?: "penerimaan" | "pengeluaran"
+  is_active?: boolean
 }): Promise<TransactionCategory[]> {
   const raw = await get<unknown>("/transaction-categories", params as QueryParams)
   return pickArray(raw) as TransactionCategory[]
+}
+
+export interface CategoryInput {
+  name: string
+  transaction_type: "penerimaan" | "pengeluaran"
+  default_account_id: number
+  description?: string | null
+  is_active?: boolean
+}
+
+export const categoryAdminApi = {
+  create: (data: CategoryInput) => post<TransactionCategory>("/transaction-categories", data),
+  update: (id: string | number, data: Partial<CategoryInput>) =>
+    put<TransactionCategory>(`/transaction-categories/${id}`, data),
 }
 
 // ---------- Assets ----------

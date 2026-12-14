@@ -21,6 +21,7 @@ import {
 } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
 import { Separator } from "@/components/ui/separator"
+import { CategoryManager } from "@/components/settings/CategoryManager"
 import { useAuth } from "@/auth/auth-context"
 import { ApiClientError, authApi } from "@/services/api"
 
@@ -70,7 +71,7 @@ export default function SettingsPage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <PageHeader printable={false} title="Pengaturan" description="Profil pengguna dan keamanan akun" />
+      <PageHeader printable={false} title="Pengaturan" description="Profil pengguna, keamanan akun, dan kategori transaksi" />
 
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         <Card>
@@ -188,20 +189,7 @@ export default function SettingsPage() {
         </Card>
       </div>
 
-      <Card>
-        <CardHeader>
-          <CardTitle>Pengaturan Sistem</CardTitle>
-          <CardDescription>
-            Pengaturan lainnya (kategori transaksi, akun default, dsb.) dikelola oleh admin
-            melalui backend.
-          </CardDescription>
-        </CardHeader>
-        <CardContent>
-          <p className="text-sm text-muted-foreground">
-            Belum ada pengaturan sistem tambahan yang dapat dikonfigurasi dari antarmuka.
-          </p>
-        </CardContent>
-      </Card>
+      {user.role === "admin" ? <CategoryManager /> : null}
     </div>
   )
 }

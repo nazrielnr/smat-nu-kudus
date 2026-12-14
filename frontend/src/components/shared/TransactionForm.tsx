@@ -105,7 +105,7 @@ export function TransactionForm({ transactionType, existing }: TransactionFormPr
 
   const categories = useQuery({
     queryKey: queryKeys.categories({ transaction_type: transactionType }),
-    queryFn: () => categoriesApi({ transaction_type: transactionType }),
+    queryFn: () => categoriesApi({ transaction_type: transactionType, is_active: true }),
   })
 
   const wakifList = useQuery({
