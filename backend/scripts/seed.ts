@@ -201,8 +201,8 @@ async function main() {
 
   // --- users (5 roles, password: Password123!) ---
   const users = [
-    ["Administrator NU", "admin@mariwakaf.id", "admin"],
-    ["Bendahara NU", "bendahara@mariwakaf.id", "bendahara"],
+    ["Admin", "admin@mariwakaf.id", "admin"],
+    ["Bendahara", "bendahara@mariwakaf.id", "bendahara"],
     ["Pengelola Aset", "pengelola.aset@mariwakaf.id", "pengelola_aset"],
     ["Pemeriksa", "pemeriksa@mariwakaf.id", "pemeriksa"],
     ["Pimpinan", "pimpinan@mariwakaf.id", "pimpinan"],
