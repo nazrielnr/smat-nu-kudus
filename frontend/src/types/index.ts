@@ -1,4 +1,4 @@
-// Shared API types matching the SMAT NU Kudus backend contract.
+// Shared API types matching the MariWakaf backend contract.
 // Base URL: /api/v1, JSON envelope { success, data } | { success, error }.
 
 export type Role = "admin" | "bendahara" | "pengelola_aset" | "pemeriksa" | "pimpinan"

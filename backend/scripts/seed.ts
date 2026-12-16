@@ -201,11 +201,11 @@ async function main() {
 
   // --- users (5 roles, password: Password123!) ---
   const users = [
-    ["Administrator NU", "admin@nu-kudus.id", "admin"],
-    ["Bendahara NU", "bendahara@nu-kudus.id", "bendahara"],
-    ["Pengelola Aset", "pengelola.aset@nu-kudus.id", "pengelola_aset"],
-    ["Pemeriksa", "pemeriksa@nu-kudus.id", "pemeriksa"],
-    ["Pimpinan", "pimpinan@nu-kudus.id", "pimpinan"],
+    ["Administrator NU", "admin@mariwakaf.id", "admin"],
+    ["Bendahara NU", "bendahara@mariwakaf.id", "bendahara"],
+    ["Pengelola Aset", "pengelola.aset@mariwakaf.id", "pengelola_aset"],
+    ["Pemeriksa", "pemeriksa@mariwakaf.id", "pemeriksa"],
+    ["Pimpinan", "pimpinan@mariwakaf.id", "pimpinan"],
   ] as const;
   // Production: SEED_PASSWORDS_OUT=<file> -> random per-user passwords, written (mode 600) to that file.
   const passwordsOut = process.env.SEED_PASSWORDS_OUT;
@@ -321,11 +321,11 @@ async function main() {
 
 function idOf(email: string): number {
   const map: Record<string, number> = {
-    "admin@nu-kudus.id": 1,
-    "bendahara@nu-kudus.id": 2,
-    "pengelola.aset@nu-kudus.id": 3,
-    "pemeriksa@nu-kudus.id": 4,
-    "pimpinan@nu-kudus.id": 5,
+    "admin@mariwakaf.id": 1,
+    "bendahara@mariwakaf.id": 2,
+    "pengelola.aset@mariwakaf.id": 3,
+    "pemeriksa@mariwakaf.id": 4,
+    "pimpinan@mariwakaf.id": 5,
   };
   return map[email]!;
 }

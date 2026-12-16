@@ -1,4 +1,4 @@
-/* SMAT NU service worker: offline app shell. API calls are never cached (data & sessions stay live). */
+/* MariWakaf service worker: offline app shell. API calls are never cached (data & sessions stay live). */
 const VERSION = "v1"
 const SHELL = `shell-${VERSION}`
 const ASSETS = `assets-${VERSION}`

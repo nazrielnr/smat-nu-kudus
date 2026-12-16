@@ -4,7 +4,7 @@ const only = (process.argv[2] || "").split(",").filter(Boolean);
 const want = (id) => only.length === 0 || only.includes(id);
 const r = await new Rec().init();
 const p = r.page;
-const EMAIL = (u) => `${u}@nu-kudus.id`;
+const EMAIL = (u) => `${u}@mariwakaf.id`;
 const state = { txId: null };
 
 // ---------- scene: login ----------

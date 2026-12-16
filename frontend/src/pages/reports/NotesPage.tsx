@@ -20,7 +20,7 @@ export default function NotesPage() {
     <div className="flex flex-col gap-6">
       <PageHeader
         title="Catatan atas Laporan Keuangan (CALK)"
-        description="Catatan penjelas atas laporan keuangan SMAT NU Kudus"
+        description="Catatan penjelas atas laporan keuangan MariWakaf"
       />
 
       <DataState

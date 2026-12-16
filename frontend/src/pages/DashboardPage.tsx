@@ -78,7 +78,7 @@ export default function DashboardPage() {
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="text-xl font-semibold tracking-tight">Halo, {user?.name ?? "Pengguna"}</h1>
-          <p className="text-sm text-muted-foreground">Pusat kerja monitoring aset wakaf NU Kudus.</p>
+          <p className="text-sm text-muted-foreground">Pusat kerja monitoring aset wakaf MariWakaf.</p>
         </div>
         <div className="flex flex-wrap gap-2">
           {canTransact ? (

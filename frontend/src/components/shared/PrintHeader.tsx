@@ -9,10 +9,10 @@ export function PrintHeader() {
   return (
     <div className="hidden print:block">
       <div className="flex items-center gap-3">
-        <img src="/logo.png" alt="Logo LWPNU" className="size-14 shrink-0 object-contain" />
+        <img src="/logo.png" alt="Logo MariWakaf" className="size-14 shrink-0 object-contain" />
         <div className="flex flex-col leading-tight">
-          <p className="text-[16pt] font-bold uppercase">SMAT NU Kudus</p>
-          <p className="text-[10pt]">Sistem Monitoring Aset Wakaf dan Tanah Nahdlatul Ulama Kabupaten Kudus</p>
+          <p className="text-[16pt] font-bold uppercase">MariWakaf</p>
+          <p className="text-[10pt]">Aliran Kebaikan Abadi</p>
           {org.data?.name ? <p className="text-[10pt] font-semibold">{org.data.name}</p> : null}
         </div>
       </div>

@@ -194,7 +194,7 @@ export default function UsersPage() {
                       <Input
                         id="user-email"
                         type="email"
-                        placeholder="nama@nu-kudus.id"
+                        placeholder="nama@mariwakaf.id"
                         {...form.register("email")}
                       />
                     </FieldControl>

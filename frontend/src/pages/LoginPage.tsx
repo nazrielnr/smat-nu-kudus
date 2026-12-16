@@ -59,10 +59,10 @@ export default function LoginPage() {
   return (
     <main className="flex min-h-svh flex-col items-center justify-center gap-8 bg-muted/40 p-6">
       <div className="flex flex-col items-center gap-2 text-center">
-        <img src="/logo.png" alt="Logo LWPNU" className="size-16 rounded-xl bg-white object-contain ring-1 ring-border" />
-        <h1 className="text-2xl font-semibold tracking-tight">SMAT NU Kudus</h1>
+        <img src="/logo.png" alt="Logo MariWakaf" className="size-16 rounded-xl bg-white object-contain ring-1 ring-border" />
+        <h1 className="text-2xl font-semibold tracking-tight">MariWakaf</h1>
         <p className="max-w-sm text-sm text-muted-foreground">
-          Sistem Monitoring Aset Wakaf dan Tanah Nahdlatul Ulama Kabupaten Kudus
+          Aliran Kebaikan Abadi
         </p>
       </div>
       <Card className="w-full max-w-sm">
@@ -81,7 +81,7 @@ export default function LoginPage() {
                 <Input
                   id="login-email"
                   type="email"
-                  placeholder="nama@nu-kudus.id"
+                  placeholder="nama@mariwakaf.id"
                   autoComplete="email"
                   {...form.register("email")}
                 />
@@ -122,7 +122,7 @@ export default function LoginPage() {
           </p>
         </CardFooter>
       </Card>
-      <p className="text-xs text-muted-foreground">© LWPNU — Kabupaten Kudus</p>
+      <p className="text-xs text-muted-foreground">© MariWakaf — Aliran Kebaikan Abadi</p>
     </main>
   )
 }

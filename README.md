@@ -1,4 +1,4 @@
-# SMAT NU Kudus — Sistem Monitoring Aset Wakaf dan Tanah
+# MariWakaf — Aliran Kebaikan Abadi (Sistem Monitoring Aset Wakaf dan Tanah)
 
 Aplikasi monitoring aset wakaf dan tanah Nahdlatul Ulama Kabupaten Kudus: pencatatan wakif, transaksi keuangan wakaf, akuntansi berpasangan, laporan keuangan, serta pengelolaan aset beserta dokumennya.
 
@@ -61,11 +61,11 @@ Password semua akun: `Password123!`
 
 | Email | Role |
 |---|---|
-| admin@nu-kudus.id | admin |
-| bendahara@nu-kudus.id | bendahara |
-| pengelola.aset@nu-kudus.id | pengelola_aset |
-| pemeriksa@nu-kudus.id | pemeriksa |
-| pimpinan@nu-kudus.id | pimpinan |
+| admin@mariwakaf.id | admin |
+| bendahara@mariwakaf.id | bendahara |
+| pengelola.aset@mariwakaf.id | pengelola_aset |
+| pemeriksa@mariwakaf.id | pemeriksa |
+| pimpinan@mariwakaf.id | pimpinan |
 
 Untuk produksi, jalankan seed dengan `SEED_PASSWORDS_OUT=<file>` agar password dibuat acak per pengguna.
 

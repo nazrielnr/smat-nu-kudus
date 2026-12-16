@@ -1,6 +1,6 @@
-# SMAT NU Kudus — Backend
+# MariWakaf — Backend
 
-Sistem Monitoring Aset Wakaf dan Tanah NU Kabupaten Kudus (SMAT NU Kudus) — Backend API.
+MariWakaf — Aliran Kebaikan Abadi. Sistem Monitoring Aset Wakaf dan Tanah — Backend API.
 
 **Stack**: Hono + Cloudflare Workers + D1 (SQLite) + R2, TypeScript strict, Zod validation, Vitest.
 
@@ -48,11 +48,11 @@ Frontend Vite dev berjalan di `http://localhost:5174` (CORS allow-origin via `CO
 
 | Email | Role |
 |---|---|
-| admin@nu-kudus.id | admin |
-| bendahara@nu-kudus.id | bendahara |
-| pengelola.aset@nu-kudus.id | pengelola_aset |
-| pemeriksa@nu-kudus.id | pemeriksa |
-| pimpinan@nu-kudus.id | pimpinan |
+| admin@mariwakaf.id | admin |
+| bendahara@mariwakaf.id | bendahara |
+| pengelola.aset@mariwakaf.id | pengelola_aset |
+| pemeriksa@mariwakaf.id | pemeriksa |
+| pimpinan@mariwakaf.id | pimpinan |
 
 ## Alur Verifikasi (contoh)
 
@@ -61,7 +61,7 @@ BASE=http://localhost:8788/api/v1
 
 # login (set cookie `session` HttpOnly)
 curl -c c.txt -X POST $BASE/auth/login -H 'Content-Type: application/json' \
-  -d '{"email":"bendahara@nu-kudus.id","password":"Password123!"}'
+  -d '{"email":"bendahara@mariwakaf.id","password":"Password123!"}'
 
 # buat penerimaan
 curl -b c.txt -X POST $BASE/transactions -H 'Content-Type: application/json' \

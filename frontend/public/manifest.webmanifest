@@ -1,7 +1,7 @@
 {
-  "name": "SMAT NU Kudus — Sistem Monitoring Aset Wakaf dan Tanah",
-  "short_name": "SMAT",
-  "description": "Monitoring aset wakaf dan tanah Nahdlatul Ulama Kabupaten Kudus.",
+  "name": "MariWakaf — Aliran Kebaikan Abadi",
+  "short_name": "MariWakaf",
+  "description": "MariWakaf — Aliran Kebaikan Abadi. Monitoring aset wakaf dan tanah.",
   "lang": "id",
   "start_url": "/",
   "scope": "/",

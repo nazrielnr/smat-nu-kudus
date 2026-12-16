@@ -75,10 +75,10 @@ export function AppSidebar() {
           <SidebarMenuItem>
             <SidebarMenuButton size="lg" asChild>
               <Link to="/" onClick={() => setOpenMobile(false)}>
-                <img src="/logo.png" alt="Logo LWPNU" className="size-8 rounded-md bg-white object-contain p-0.5" />
+                <img src="/logo.png" alt="Logo MariWakaf" className="size-8 rounded-md bg-white object-contain p-0.5" />
                 <div className="grid flex-1 text-left text-sm leading-tight">
-                  <span className="truncate font-semibold">SMAT NU Kudus</span>
-                  <span className="truncate text-xs text-muted-foreground">Monitoring Aset Wakaf</span>
+                  <span className="truncate font-semibold">MariWakaf</span>
+                  <span className="truncate text-xs text-muted-foreground">Aliran Kebaikan Abadi</span>
                 </div>
               </Link>
             </SidebarMenuButton>
